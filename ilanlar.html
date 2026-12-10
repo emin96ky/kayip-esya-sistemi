@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BulBeni | İlanlar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>BulBeni</h1>
+    <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="bildir.html">Eşya Bildir</a>
+        <a href="ilanlar.html">İlanlar</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <button id="temaButonu" class="tema-btn" aria-label="Temayı değiştir">🌙</button>
+    </nav>
+</header>
+
+<main>
+    <section class="features">
+        <h2>Kayıp ve Bulunan Eşyalar</h2>
+        <p>Aradığın eşyayı aşağıdaki ilanlar arasında bulabilirsin.</p>
+
+        <input type="text" id="arama" placeholder="Eşya adı veya konum ara...">
+
+        <select id="filtre">
+            <option value="Tümü">Tüm İlanlar</option>
+            <option value="Kayıp">Kayıp Eşyalar</option>
+            <option value="Bulundu">Bulunan Eşyalar</option>
+        </select>
+<select id="kategoriFiltre">
+    <option value="Tümü">Tüm Kategoriler</option>
+    <option value="Elektronik">Elektronik</option>
+    <option value="Kişisel Eşya">Kişisel Eşya</option>
+    <option value="Aksesuar">Aksesuar</option>
+    <option value="Diğer">Diğer</option>
+</select>
+        <div id="ilanListesi" class="cards"></div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 BulBeni - Kayıp Eşya Bildirim Sistemi</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

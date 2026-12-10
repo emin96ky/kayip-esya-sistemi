@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kayıp Eşya | Ana Sayfa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>BulBeni</h1>
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="bildir.html">Eşya Bildir</a>
+            <a href="ilanlar.html">İlanlar</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <button id="temaButonu" class="tema-btn" aria-label="Temayı değiştir">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Kaybettiğin Eşyanı Birlikte Bulalım!</h2>
+            <p>Kayıp ve bulunan eşyaları kolayca paylaş, aradığını bul.</p>
+            <a href="bildir.html" class="btn">Eşya Bildir</a>
+        </section>
+<section class="istatistikler">
+    <div class="istatistik toplam">
+        <h2 id="toplamSayi">0</h2>
+        <p>Toplam İlan</p>
+    </div>
+
+    <div class="istatistik kayip">
+        <h2 id="kayipSayi">0</h2>
+        <p>Kayıp Eşya</p>
+    </div>
+
+    <div class="istatistik bulunan">
+        <h2 id="bulunanSayi">0</h2>
+        <p>Bulunan Eşya</p>
+    </div>
+</section>
+        <section class="features">
+            <h2>Son İlanlar</h2>
+            <p>Paylaşılan kayıp ve bulunan eşyalara göz at.</p>
+            <div id="anaSayfaIlanlari" class="cards"></div>
+        </section>
+        <section class="features">
+            <h2>BulBeni Nasıl Çalışır?</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>1. Bildir</h3>
+                    <p>Kaybettiğin veya bulduğun eşyayı sisteme ekle.</p>
+                </article>
+
+                <article class="card">
+                    <h3>2. Ara</h3>
+                    <p>Yayınlanan ilanlar arasında arama yap.</p>
+                </article>
+
+                <article class="card">
+                    <h3>3. Kavuş</h3>
+                    <p>Eşyanın sahibine ulaşmasına yardımcı ol.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 BulBeni - Kayıp Eşya Bildirim Sistemi</p>
+    </footer>
+<script src="js/script.js"></script>
+</body>
+</html>

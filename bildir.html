@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BulBeni | Eşya Bildir</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>BulBeni</h1>
+    <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="bildir.html">Eşya Bildir</a>
+        <a href="ilanlar.html">İlanlar</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <button id="temaButonu" class="tema-btn" aria-label="Temayı değiştir">🌙</button>
+    </nav>
+</header>
+
+<main>
+    <section class="features">
+        <h2>Kayıp veya Bulunan Eşya Bildir</h2>
+        <p>Bilgileri doldurarak yeni bir ilan oluşturabilirsin.</p>
+
+        <form id="esyaForm">
+            <label>Eşya Durumu</label>
+            <select id="durum">
+                <option value="">Seçiniz</option>
+                <option value="Kayıp">Kayıp Eşya</option>
+                <option value="Bulundu">Bulunan Eşya</option>
+            </select>
+
+            <label>Eşya Adı</label>
+            <input type="text" id="esyaAdi" placeholder="Örn: Siyah cüzdan">
+
+            <label>Kategori</label>
+            <select id="kategori">
+                <option value="">Kategori seçiniz</option>
+                <option value="Elektronik">Elektronik</option>
+                <option value="Kişisel Eşya">Kişisel Eşya</option>
+                <option value="Aksesuar">Aksesuar</option>
+                <option value="Diğer">Diğer</option>
+            </select>
+
+            <label>Konum</label>
+            <input type="text" id="konum" placeholder="Örn: İstanbul">
+
+            <label>Açıklama</label>
+            <textarea id="aciklama" placeholder="Eşya hakkında bilgi ver..."></textarea>
+            <label for="iletisim">İletişim Bilgisi</label>
+<input type="text" id="iletisim" placeholder="Telefon numarası veya e-posta adresi">
+
+<label for="fotograf">Eşya Fotoğrafı (İsteğe Bağlı)</label>
+<input type="file" id="fotograf" accept="image/*">
+
+<img id="fotografOnizleme" alt="Eşya fotoğrafı önizlemesi" style="display: none; width: 100%; max-height: 250px; object-fit: contain; border-radius: 10px; margin-top: 10px;">
+            <button type="submit" class="btn">İlan Oluştur</button>
+        </form>
+
+        <p id="mesaj"></p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 BulBeni - Kayıp Eşya Bildirim Sistemi</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
